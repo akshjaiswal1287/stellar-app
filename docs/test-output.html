@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BountyFlow Test Output</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #000;
+        color: #f8fafc;
+        font-family:
+          "General Sans",
+          Inter,
+          system-ui,
+          sans-serif;
+      }
+
+      pre {
+        width: min(980px, calc(100vw - 48px));
+        margin: 0;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 8px;
+        padding: 28px;
+        background: #111;
+        color: #d1fae5;
+        font-size: 18px;
+        line-height: 1.65;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <pre>npm test
+Test Files  3 passed (3)
+Tests       6 passed (6)
+
+cargo test --manifest-path contracts/Cargo.toml
+bounty-flow        3 passed
+reputation-token   2 passed
+
+npm run build
+TypeScript + Vite production build passed</pre>
+  </body>
+</html>
