@@ -12,4 +12,5 @@ doctest = false
 soroban-sdk = { workspace = true }
 
 [dev-dependencies]
+reputation-token = { path = "../reputation-token" }
 soroban-sdk = { workspace = true, features = ["testutils"] }
