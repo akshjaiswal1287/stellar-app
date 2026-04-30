@@ -1,5 +1,5 @@
 {
-  "name": "level-2-yellow-belt-submission-overview-2",
+  "name": "bountyflow-stellar-dapp",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@creit.tech/stellar-wallets-kit": "^2.1.0",
