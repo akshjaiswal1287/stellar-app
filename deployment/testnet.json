@@ -1,0 +1,37 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "deployer": "GB3UD425FJS43QKH6X2MD3NIEIWW4KSRVFNXLVS6ONV4WA6ACIJ6N3FU",
+  "hunter": "GCQ2FDVZLLZRDFMAFVB3SAOEGHAP6NH5CQX2UYZ6KLYGYSFAHUMJEUCL",
+  "nativeTokenContract": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "contracts": {
+    "bountyFlow": "CCSNOB5PK6KFPDDV3KY2KWAHZODE3BA4EPZ5Q2T76TNE3RVBOOO4N7PV",
+    "reputationToken": "CBGLV3CUOEBHVO7EOXKKNM6UMQAQTRDRWORJUDDN43DWZSXX27SFUCBS"
+  },
+  "wasmHashes": {
+    "bountyFlow": "0d3ed1512ded576f31962092e4ad241c70e3cfda4fa51c998f0f44ade813546e",
+    "reputationToken": "2edf1ba706bed5990ede36e63c41e9e5ea36cd51b5d8af9d89a2fc3f04b9be0d"
+  },
+  "transactions": {
+    "reputationDeploy": "116e9763f5dde0f185d84b142566b14deb7ded943e336a3795dbcd350cc560cc",
+    "bountyFlowDeploy": "f7630d814b540a5b45144481977279a900a6338dd4efe7217a7f1dfb340f1739",
+    "reputationInit": "e1160951f8ca7149440b10e60c44990800e2bf08040c93d759d26ec9cb79afbd",
+    "bountyFlowInit": "bec29c6b16fe783404539d9ece5d9988b99b2a8c8b9695e13e34e3e89efa3287",
+    "registerIssuer": "7c8c3aeac2f11495c7e1ea6655bc49f0352602dde00f91b9031afcc15fad2d9b",
+    "createBounty": "5a23baba24159787286e02aac203e4d18779979a2557485249e599efece74242",
+    "submitWork": "31b7e9821d2d178d135fdb29d7f1e157e80684fa694a04b78fb9ae2c51637898",
+    "approveWork": "07a496b71d34d943215275c0bf9051e93f1966c1f11972935d21b46e38d7d52c"
+  },
+  "sampleBounty": {
+    "id": 1,
+    "rewardStroops": "10000000",
+    "status": "Approved",
+    "reputationAwarded": "100"
+  },
+  "explorer": {
+    "bountyFlowContract": "https://lab.stellar.org/r/testnet/contract/CCSNOB5PK6KFPDDV3KY2KWAHZODE3BA4EPZ5Q2T76TNE3RVBOOO4N7PV",
+    "reputationTokenContract": "https://lab.stellar.org/r/testnet/contract/CBGLV3CUOEBHVO7EOXKKNM6UMQAQTRDRWORJUDDN43DWZSXX27SFUCBS",
+    "approveWorkTransaction": "https://stellar.expert/explorer/testnet/tx/07a496b71d34d943215275c0bf9051e93f1966c1f11972935d21b46e38d7d52c"
+  }
+}
